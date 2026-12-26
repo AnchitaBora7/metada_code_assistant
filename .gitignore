@@ -1,0 +1,51 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+secrets/
+private_data/
+
+# Python and JavaScript build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Local databases, history, downloads and generated exports
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.duckdb
+*.duckdb.wal
+runtime/
+downloads/
+examples/generated_outputs/
+examples/sample_dbt_project/target/
+examples/sample_dbt_project/dbt_packages/
+examples/sample_dbt_project/logs/
+profiles.yml
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
